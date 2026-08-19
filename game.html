@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TIC-TAC-TOE</title>
+    <link rel="stylesheet" href="game.css">
+</head>
+<body>
+    <canvas id="confettiCanvas"></canvas>
+
+    <header class="nav">
+        <div class="navbar">
+
+            <div class="rage">
+                <a class="info" href="info.html">
+                    <div class="img"></div>
+                    <div class="name">
+                        <div class="me">made by</div>
+                        <div class="by">DRSHN</div>
+                    </div>
+                </a>
+            </div>
+
+            <button id="newGameBtn" class="new-game-btn hidden" type="button">
+                ⚔ NEW GAME
+            </button>
+
+            <div class="player">
+                <div class="greeting">Let's see🎮😎,</div>
+                <div id="usernameDisplay" class="username">Player 1 and Player 2</div>
+            </div>
+
+            <div class="game-controls">
+                <div class="gme">
+                  <div class="gamename">TIC - TAC - TOE BATTLE!!!</div>
+                </div>
+
+                <button class="reset-btn" id="resetBtn">
+                   ↻
+                </button>
+            </div>
+
+        </div>
+    </header>
+
+    <main class="ttt">
+        <div class="gamearena">
+
+            <div class="box1" id="box1">
+                <div class="result" id="result1">
+                    <span class="result-text"></span>
+                </div>
+                <div class="user">Sheff 1 👺</div>
+                    <div class="O">O</div>
+                <div class="player1" id="player1Name">Player 1</div>
+            </div>
+
+            <div class="container">
+                <div class="game">
+                    <button class="box"></button>
+                    <button class="box"></button>
+                    <button class="box"></button>
+                    <button class="box"></button>
+                    <button class="box"></button>
+                    <button class="box"></button>
+                    <button class="box"></button>
+                    <button class="box"></button>
+                    <button class="box"></button>
+                </div>
+            </div>
+
+            <div class="box1" id="box2">
+                <div class="result" id="result2">
+                    <span class="result-text"></span>
+                </div>
+                <div class="user">Sheff 2 👹</div>
+                    <div class="O">X</div>
+                <div class="player1" id="player2Name">Player 2</div>
+            </div>
+
+        </div>
+
+    </main>
+
+    <script src="game.js"></script>
+</body>
+</html>

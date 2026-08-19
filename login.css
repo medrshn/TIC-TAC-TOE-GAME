@@ -1,0 +1,236 @@
+*{
+    margin:0;
+    padding:0;
+}
+body {
+    margin: 0;
+    min-height: 100vh;
+    position: relative;
+    overflow: hidden;
+}
+
+body::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: url("./login\ wallpaper.jpg");
+    background-size: cover;
+    background-position: center;
+    filter: blur(0px);
+    transform: scale(1.05);
+    z-index: -2;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.box {
+    height: 600px;
+    width: 550px;
+    background: rgba(7, 4, 2, 0.25);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    box-shadow: 0 8px 40px rgb(0, 0, 0);
+    border-radius: 15%;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all 0.3s ease;
+}
+
+.box:hover {
+    transform: translate(-50%, -50%) translateY(-8px);
+    background: rgba(7, 4, 2, 0.25);
+    border: 1px solid rgba(255, 255, 255, 0.323);
+    box-shadow:
+        0 20px 60px rgba(0, 0, 0, 0.7),
+        0 0 30px rgba(0, 0, 0, 0.314);
+}
+
+.login {
+    height: 500px;
+    width: 500px;
+
+    font-family: "Trebuchet MS", sans-serif;
+    color: aliceblue;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.heading {
+    color: aliceblue;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 28px;
+    font-weight: 800;
+    text-align: center;
+    margin-top: 10px;
+    letter-spacing: 1px;
+}
+
+.talk{
+    font-size:18px;
+    color:rgb(172, 156, 156);
+    text-align: center;
+}
+
+.entry {
+    margin-top: 25px;
+    padding: 0 30px;
+}
+
+.playerone,
+.playertwo {
+    font-size: 21px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    margin-bottom: 12px;
+}
+
+.playertwo {
+    margin-top: 15px;
+}
+
+.vs {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin: 10px 0;
+    color: rgba(255, 255, 255, 0.65);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.vs span {
+    font-size: 23px;
+    opacity: 0.7;
+}
+
+.entrurname {
+    width: 100%;
+    height: 45px;
+    box-sizing: border-box;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 10px;
+    padding: 0 15px;
+    color: white;
+    font-family: "Trebuchet MS", sans-serif;
+    font-size: 16px;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.entrurname::placeholder {
+    color: rgba(255, 255, 255, 0.45);
+}
+
+.entrurname:focus {
+    border-color: rgba(255, 255, 255, 0.4);
+    background: rgba(255, 255, 255, 0.09);
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.08);
+}
+
+.entrurname.input-error {
+    border-color: rgba(255, 90, 90, 0.8);
+    box-shadow: 0 0 12px rgba(255, 60, 60, 0.25);
+    animation: shake 0.35s ease;
+}
+
+@keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-6px); }
+    75% { transform: translateX(6px); }
+}
+
+.battle-message {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: rgba(255, 255, 255, 0.55);
+}
+
+.battle-message span {
+    display: block;
+    margin-top: 6px;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.85);
+    letter-spacing: 3px;
+}
+
+.error-msg {
+    text-align: center;
+    min-height: 18px;
+    margin-top: 10px;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #ff6b6b;
+}
+
+.ready {
+    text-align: center;
+    margin-top: 10px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.PROVE {
+    height: 50px;
+    width: 280px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 12px;
+    color: aliceblue;
+    font-family: "Trebuchet MS", sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.PROVE:hover {
+    transform: translateY(-4px);
+    background: rgba(65, 45, 35, 0.65);
+    border-color: rgba(255, 255, 255, 0.3);
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.5),
+        0 0 20px rgba(160, 90, 50, 0.15);
+}
+
+.text{
+    text-decoration:none;
+}
+
+.footer {
+    display: flex;
+    justify-content: center;
+    margin-top: 15px;
+}
+
+.mini-footer {
+    text-align: center;
+    margin-top: 10px;
+    font-size: 13px;
+    letter-spacing: 3px;
+    color: rgba(255, 255, 255, 0.52);
+}

@@ -1,0 +1,83 @@
+*{
+    margin:0;
+    padding:0;
+}
+
+body {
+    font-family: 'Outfit', sans-serif;
+}
+
+.drshn{
+    position: relative;
+    min-height: 100vh;
+    overflow: hidden;
+    display: flex;
+    flex-direction:column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.drshn::before {
+    content: "";
+    position: absolute;
+    inset: -20px;
+    background: url("./lock\ screen\ wallpaper.png") center / cover no-repeat;
+    filter: blur(3px);
+    transform: scale(1.05);
+    z-index: -2;
+}
+
+.drshn::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+    z-index: -1;
+}
+
+#text{
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    max-width: 700px;
+    text-decoration: none;
+    color:white;
+    font-size: 22px;
+}
+
+.btn1{
+    padding: 10px 20px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.08);
+    color: white;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 20px;
+}
+
+.btn1:hover{
+    transform: translateY(4px);
+    background: rgba(255, 255, 255, 0.15);
+    border-color: rgba(255, 255, 255, 0.6);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+
+.btn2{
+    padding: 20px 40px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.08);
+    color: white;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 20px;
+}
+
+.btn2:hover{
+    transform: translateY(-4px);
+    background: rgba(255, 255, 255, 0.15);
+    border-color: rgba(255, 255, 255, 0.6);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
